@@ -9,6 +9,7 @@ export default function HomePage() {
 
   useEffect(() => {
     const random = Math.floor(1000 + Math.random() * 9000);
+
     setUsername(`quest_${random}`);
   }, []);
 
@@ -50,7 +51,7 @@ export default function HomePage() {
         </div>
 
         <div className="mt-10">
-          <Link href="/quiz">
+          <Link href="/play">
             <button className="flex h-14 w-full items-center justify-center gap-2 rounded-2xl bg-[#FF9933] font-bold text-black">
               Start Journey
               <ArrowRight size={18} />
